@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Foxford Text Extractor",
+  "version": "0.1.0",
+  "description": "Добавляет кнопку для извлечения текста и ссылок на изображения из заданий на Foxford.",
+  "permissions": ["clipboardWrite"],
+  "host_permissions": ["*://*.foxford.ru/*"],
+  "content_scripts": [
+    {
+      "matches": ["*://*.foxford.ru/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
